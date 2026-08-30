@@ -29,10 +29,11 @@ export default function Hero() {
       </motion.div>
       <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.15 }}>
         <div className="orbit orbit-one" aria-hidden="true" /><div className="orbit orbit-two" aria-hidden="true" />
-        <div className="portrait-shell">
-          <div className="portrait-topline"><span>Portfolio / 2026</span><i /></div>
-          <img src="/srinivas-hemanth.webp" alt="M Ch Srinivas Hemanth" width="1000" height="922" fetchPriority="high" />
-          <div className="portrait-caption"><strong>M Ch Srinivas Hemanth</strong><span>Full-Stack Developer</span></div>
+        <div className="profile-photo-wrap">
+          <div className="profile-photo-ring">
+            <img src="/srinivas-hemanth.webp" alt="Profile photo of M Ch Srinivas Hemanth" width="1000" height="922" fetchPriority="high" />
+          </div>
+          <div className="profile-photo-status"><span /> Full-Stack Developer</div>
         </div>
         <div className="code-window">
           <div className="window-bar"><span /><span /><span /><b>developer.js</b></div>
