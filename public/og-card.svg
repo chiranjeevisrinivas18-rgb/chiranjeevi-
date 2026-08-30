@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#07110f"/><stop offset="1" stop-color="#10261e"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#g)"/><circle cx="1020" cy="110" r="240" fill="#b8f56a" opacity=".08"/>
+  <text x="92" y="250" fill="#f4f8f6" font-family="Arial, sans-serif" font-size="72" font-weight="700">M Ch Srinivas Hemanth</text>
+  <text x="94" y="330" fill="#b8f56a" font-family="Arial, sans-serif" font-size="35">Computer Science &amp; Engineering Student</text>
+  <text x="94" y="385" fill="#9bacA5" font-family="Arial, sans-serif" font-size="35">Full-Stack Developer</text>
+</svg>
